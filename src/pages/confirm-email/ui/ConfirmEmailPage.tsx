@@ -41,7 +41,7 @@ export const ConfirmEmailPage = () => {
         <div style={header}>
           <span style={{ fontSize:"42px" }}>🔐</span>
           <h1 style={{ color:"#0f172a", margin:"12px 0 4px", fontSize:"24px", fontWeight: 700, letterSpacing: "-0.5px" }}>
-            ESFOT Auth
+            Veedor App
           </h1>
           <p style={{ color:"#64748b", margin:0, fontSize:"14px" }}>
             Confirmación de cuenta

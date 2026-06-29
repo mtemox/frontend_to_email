@@ -10,7 +10,7 @@ export const ResetPasswordPage = () => (
           Nueva contraseña
         </h1>
         <p style={{ color:"#64748b", margin:0, fontSize:"14px" }}>
-          ESFOT Auth — Recuperación de acceso
+          Veedor App — Recuperación de acceso
         </p>
       </div>
       <div style={{ padding:"36px 32px" }}>
